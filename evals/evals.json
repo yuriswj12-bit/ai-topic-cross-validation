@@ -1,0 +1,20 @@
+{
+  "skill": "ai-topic-cross-validation",
+  "test_cases": [
+    {
+      "name": "generate_doubao_prompt",
+      "input": "帮我生成一个发给豆包的提示词，找最近1个月内抖音上AI工具教程的高互动内容，排除漫剧AIGC",
+      "assertions": ["outputs a complete Doubao prompt", "targets last 1 month", "excludes 漫剧 and AIGC", "requests structured data"]
+    },
+    {
+      "name": "cross_and_recommend_topics",
+      "input": "我有豆包返回的抖音AI横评数据，结合推特上高曝光教程类帖子，给我推荐3个适合高质量AI博主的选题",
+      "assertions": ["cross-analyzes both sources", "outputs prioritized topics", "does not filter by production style"]
+    },
+    {
+      "name": "focus_tutorial_posts",
+      "input": "推特那边优先找曝光高的教程类帖子，豆包找1个月内高互动排除AIGC",
+      "assertions": ["focuses Twitter on high-exposure tutorial posts", "Doubao targets last 1 month high-interaction excluding AIGC"]
+    }
+  ]
+}

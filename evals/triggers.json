@@ -1,0 +1,25 @@
+{
+  "skill": "ai-topic-cross-validation",
+  "test_cases": [
+    {
+      "input": "帮我交叉豆包和推特的数据选抖音AI选题",
+      "should_trigger": true
+    },
+    {
+      "input": "生成发给豆包的提示词找高互动AI内容",
+      "should_trigger": true
+    },
+    {
+      "input": "根据抖音和Twitter数据推荐AI博主视频选题",
+      "should_trigger": true
+    },
+    {
+      "input": "怎么做AI漫剧",
+      "should_trigger": false
+    },
+    {
+      "input": "写一段Python代码",
+      "should_trigger": false
+    }
+  ]
+}
